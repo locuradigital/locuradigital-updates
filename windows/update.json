@@ -2,18 +2,24 @@
   "schema": 1,
   "channel": "windows-official",
   "platform": "windows-x64",
-  "version": "1.3.5",
-  "url": "https://github.com/locuradigital/locuradigital-updates/releases/download/windows-v1.3.5/LocuraDigitalW-1.3.5-Setup.exe",
-  "size": 44272586,
-  "sha256": "CA068F685847960594DAA1F10754074E054F518145187CEF6AD0ED4C768A37FB",
-  "appSha256": "2BC7A4146FAFC2DF8FC18DB8679F7B92356F91435C6130B1B73B1518F0BBB574",
+  "version": "1.5.0",
+  "url": "https://github.com/locuradigital/locuradigital-updates/releases/download/windows-v1.5.0/LocuraDigitalW-1.5.0-Setup.exe",
+  "size": 44301141,
+  "sha256": "3F93266F37862D8E3546ACA64251024C2A7A4A3023974C4F6C437FF5199199AE",
+  "appSha256": "9439D096CCE15C6693C5EE4A6B9B9AEACC9F1AE4F02256C7B3BD9B832C980162",
   "changes": [
     "Actualización recomendada para Windows x64 desde la 1.2.7 o la 1.2.8. Conserva perfiles, favoritos, «Continuar viendo», descargas y ajustes.",
     "Las próximas actualizaciones llegan firmadas digitalmente y la app comprueba la firma antes de instalar.",
-    "La VPN ya no se queda detenida para siempre si choca con otra VPN (por ejemplo, Cloudflare WARP): avisa de que hay otra VPN activa y, si una sesión anterior quedó sin cerrar, se restablece sola o con el botón «Restablecer VPN», sin tocar tus perfiles, favoritos ni descargas.",
-    "Una sesión de la VPN que quedó sin cerrar (por ejemplo, con otra VPN como Tailscale o Cloudflare WARP activa) ya no impide instalar actualizaciones ni volver a conectar la VPN de la app.",
-    "El catálogo ya no se descarga en cada apertura cuando el proveedor deja unas pocas entradas sin clasificar, sin aviso por esas entradas, y el informe de errores muestra cuánto tarda la actualización del catálogo.",
-    "Informe de errores con el título del contenido, aviso claro si otra VPN (por ejemplo, Cloudflare WARP) impide actualizar, «Actualizar» desconecta la VPN de la app antes de instalar, barra de progreso al actualizar el contenido, diagnóstico con «Guardar informe», logos de TV enteros, reanudación al instante tras pausas largas e instalación automática de WebView2."
+    "Funciona con la lista nueva del proveedor y su servidor nuevo (dirección segura https con puerto): entras con tu usuario y tu contraseña de siempre, y las películas, los capítulos y las descargas se abren aunque el servidor redirija el vídeo.",
+    "Series como en la app del televisor: todas las series de tu cuenta y de tu lista, en las mismas categorías del proveedor; al abrir una serie salen todas sus temporadas y todos sus capítulos, sin capítulos sueltos «S01E01».",
+    "El mismo orden que en la tele: «Recién añadidos», «Todo» y cada categoría muestran primero lo más nuevo.",
+    "Carátulas y nombres en las tarjetas, también cuando el proveedor manda la imagen desde otro servidor; si no hay carátula, el hueco queda limpio.",
+    "Los capítulos arrancan: si uno no arranca a la primera, la app comprueba el enlace con el servidor y lo vuelve a intentar sola.",
+    "Películas y canales de TV tal como vienen en la lista: mismas categorías, nombres y orden.",
+    "«Continuar viendo» vuelve a Inicio y recoge también los capítulos de las series que todavía no has abierto. Tus perfiles, favoritos, progreso, descargas y ajustes se conservan.",
+    "«Actualizar» también está en la pantalla de inicio de sesión, con «Actualizar lista» y «Actualizar aplicación»; si ya tienes la última versión, dice «Todo al día».",
+    "Menos consultas al proveedor y a los servidores de la VPN; si el servidor rechaza el acceso, sigues viendo tu catálogo guardado y puedes pulsar «Reintentar».",
+    "VPN más fiable: el aviso de otra VPN activa se lee completo y «Restablecer VPN» limpia los restos de una conexión anterior."
   ],
   "mandatory": false
 }
