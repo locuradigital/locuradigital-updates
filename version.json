@@ -1,19 +1,21 @@
 {
   "schemaVersion": 1,
   "packageName": "com.locuradigital.app",
-  "versionCode": 347,
-  "versionName": "1.3.1",
-  "apkUrl": "https://github.com/locuradigital/locuradigital-updates/releases/download/v1.3.1/LocuraDigital.apk",
-  "sha256": "71F45A45478F27276D30404D145BE56F67CB14822241C407078AE30FAEED0844",
-  "size": 100776956,
+  "versionCode": 387,
+  "versionName": "1.3.2",
+  "apkUrl": "https://github.com/locuradigital/locuradigital-updates/releases/download/v1.3.2/LocuraDigital.apk",
+  "sha256": "9D8BF8F557D9B173C6093752F2B761DFFFE1FA9A960D91C924E82DE4E2F44811",
+  "size": 100990244,
   "mandatory": false,
   "maintenance": false,
   "message": "",
   "changes": [
-    "El reproductor ya no entra en bucle ni se cierra solo",
-    "La Guía y los géneros cargan más rápido",
-    "La app hace muchas menos consultas en segundo plano",
-    "VPN más segura: siempre hay una salida si algo se queda a medias (Desconectar y Restablecer funcionan siempre)",
-    "La actualización de la app y de la lista siguen funcionando igual"
+    "Favoritos te avisa cuando una serie tiene un episodio nuevo o una temporada nueva",
+    "El buscador filtra mientras escribes, también con el teclado de Google TV",
+    "Se ve mucho mejor qué tienes marcado con el mando",
+    "Lo que ya has visto y por dónde ibas se mantiene al cerrar y volver a abrir la app",
+    "Los capítulos salen con su número y su título, y ya no se mezclan con las películas",
+    "Audio y subtítulos más fáciles de leer, y la app recuerda lo que elijas",
+    "Muchos arreglos pequeños en TV, Cine, Series y la VPN"
   ]
 }
