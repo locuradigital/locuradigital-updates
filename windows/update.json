@@ -2,12 +2,14 @@
   "schema": 1,
   "channel": "windows-official",
   "platform": "windows-x64",
-  "version": "1.6.0",
-  "url": "https://github.com/locuradigital/locuradigital-updates/releases/download/windows-v1.6.0/LocuraDigitalW-1.6.0-Setup.exe",
-  "size": 44446434,
-  "sha256": "86B6AED9445FC8059651BBA14BB958A4394A5D8112A1C2E66C783FEF915F64AF",
-  "appSha256": "7F8225724A7EC673ECA8BE923EF632322168D6F8F1318634CE81AA6F56A12153",
+  "version": "1.6.1",
+  "url": "https://github.com/locuradigital/locuradigital-updates/releases/download/windows-v1.6.1/LocuraDigitalW-1.6.1-Setup.exe",
+  "size": 44453818,
+  "sha256": "965DB6141DB38242FDFF4BF289BCF5A8A5F0D667D2073968DFA85540A0AFAB17",
+  "appSha256": "9F1A08A07DBA61A796A09D56ADAFE32E0C90A3A36C660F7C3D4CAB508815B0A3",
   "changes": [
+    "Series: la lista de episodios del reproductor es ahora una franja en la parte de abajo, con el vídeo a la vista. Tiene las temporadas, los episodios vistos y empezados, y se maneja con las flechas, el ratón o el mando.",
+    "Series: al seguir un episodio desde «Continuar viendo» ya puedes cambiar a otro y pasar al siguiente, también de temporada, sin tener que abrir antes la serie.",
     "La ventana «Filtrar por género» es más ancha y clara: los géneros en botones con su número, el elegido marcado, y se recorre con las flechas en las cuatro direcciones.",
     "Al mantener pulsada una carátula, el menú es más claro: carátula, por dónde vas y si es favorita; botón «Continuar» o «Ver», y cada opción explica lo que hace.",
     "Los favoritos se ven mejor: estrella en un círculo amarillo y franja amarilla al pie en todas las carátulas, también en Inicio; estrella en «Buscar en todo»; aviso al añadir o quitar, y botón «En Favoritos» en la ficha.",
@@ -37,9 +39,7 @@
     "Las actualizaciones se descargan solas y sin molestar mientras usas la app (más despacio si estás viendo algo); cuando están listas y comprobadas, en Inicio te sale «Tienes una actualización por instalar» con «Ahora» o «Más tarde».",
     "Si la descarga se corta (por ejemplo, se va Internet o cierras la app), sigue donde se quedó; la app comprueba antes que hay espacio y borra sola los instaladores viejos que ya no hacen falta.",
     "El catálogo se pone al día cada 4 horas sin pantallas de carga y nunca mientras ves algo.",
-    "La VPN nunca se queda parada en «Desconectando» o «Conectando»: la app lo vigila también tras suspender el PC y lo arregla sola.",
-    "La actualización ya no se para por restos de una conexión VPN anterior ni por tener instalada otra VPN (Cloudflare WARP, Tailscale…); si algo impide instalar, la app dice el motivo exacto y qué hacer, y lo deja anotado en su registro.",
-    "Funciona con la lista nueva del proveedor y su servidor nuevo (dirección segura https con puerto): entras con tu usuario y tu contraseña de siempre, y las películas, los capítulos y las descargas se abren aunque el servidor redirija el vídeo."
+    "La VPN nunca se queda parada en «Desconectando» o «Conectando»: la app lo vigila también tras suspender el PC y lo arregla sola."
   ],
   "mandatory": false
 }
